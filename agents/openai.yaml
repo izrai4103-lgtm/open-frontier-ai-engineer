@@ -1,4 +1,4 @@
 interface:
   display_name: "Open Frontier AI Engineer"
-  short_description: "Free modern AI agent stack builder"
-  default_prompt: "Use $open-frontier-ai-engineer to design a free local AI agent stack and scaffold the repository."
+  short_description: "Advanced open AI agent builder"
+  default_prompt: "Use $open-frontier-ai-engineer to design, route, evaluate, and harden a free local AI agent stack."

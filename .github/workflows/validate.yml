@@ -16,3 +16,13 @@ jobs:
         run: python -m py_compile scripts/*.py
       - name: Validate skill structure
         run: python scripts/validate_skill.py .
+      - name: Stack recommendation smoke test
+        run: python scripts/choose_stack.py --task skill-repo --hardware laptop --privacy local --format json
+      - name: Model routing smoke test
+        run: python scripts/model_router.py --role coder --hardware laptop --privacy local --format json
+      - name: Blueprint smoke test
+        run: python scripts/agent_blueprint.py --profile skill-repo --name open-frontier-ai-engineer --format json
+      - name: Local eval suite
+        run: python scripts/eval_runner.py --suite skill --target .
+      - name: Capability audit
+        run: python scripts/capability_audit.py . --min-score 85
